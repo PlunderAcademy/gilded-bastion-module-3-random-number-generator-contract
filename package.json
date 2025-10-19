@@ -1,0 +1,44 @@
+{
+  "name": "gilded-bastion-module-3-random-number-generator-contract",
+  "version": "0.12.18",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "compile": "npx hardhat compile",
+    "test": "npx hardhat test",
+    "deploy:local": "npx hardhat run scripts/deploy-rng.ts",
+    "deploy:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/deploy-rng.ts --network zilliqaTestnet",
+    "commit:local": "npx hardhat run scripts/commit-random.ts",
+    "commit:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/commit-random.ts --network zilliqaTestnet",
+    "reveal:local": "npx hardhat run scripts/reveal-random.ts",
+    "reveal:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/reveal-random.ts --network zilliqaTestnet",
+    "check:local": "npx hardhat run scripts/check-commitment.ts",
+    "check:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/check-commitment.ts --network zilliqaTestnet",
+    "cancel:local": "npx hardhat run scripts/cancel-commitment.ts",
+    "cancel:testnet": "HARDHAT_NETWORK=zilliqaTestnet npx hardhat run scripts/cancel-commitment.ts --network zilliqaTestnet"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PlunderAcademy/gilded-bastion-module-3-random-number-generator-contract.git"
+  },
+  "keywords": [],
+  "author": "Gary Smallacombe <gary.smallacombe@gmail.com> (https://plunderswap.com/)",
+  "license": "SEE LICENSE IN LICENSE",
+  "bugs": {
+    "url": "https://github.com/PlunderAcademy/gilded-bastion-module-3-random-number-generator-contract/issues"
+  },
+  "homepage": "https://github.com/PlunderAcademy/gilded-bastion-module-3-random-number-generator-contract#readme",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.0.3",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.0",
+    "@types/node": "^22.18.11",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.4",
+    "hardhat": "^3.0.7",
+    "typescript": "~5.8.0",
+    "viem": "^2.38.3"
+  },
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}
